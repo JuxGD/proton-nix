@@ -5,11 +5,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "dwproton";
-  version = "11.0-18";
+  version = "11.0-19";
 
   src = fetchzip {
     url = "https://dawn.wine/dawn-winery/${finalAttrs.pname}/releases/download/dwproton-${finalAttrs.version}/dwproton-${finalAttrs.version}-x86_64.tar.xz";
-    hash = "sha256-F0bNb4rRJmJv3xTrau7/u5zJhzJ2OTotkyBkprQSfng=";
+    hash = "sha256-Da0T4XXmWgrLhgWe/UjRKvFErZShz0nImnM8KHjXGi0=";
   };
 
   dontUnpack = true;
